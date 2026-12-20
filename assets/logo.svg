@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="scanclip">
+      <rect x="0" y="0" width="256" height="256"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="256" height="256" fill="#0A0E14"/>
+
+  <!-- Subtle scanlines -->
+  <g clip-path="url(#scanclip)" opacity="0.08">
+    <line x1="0" y1="8" x2="256" y2="8" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="20" x2="256" y2="20" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="32" x2="256" y2="32" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="44" x2="256" y2="44" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="56" x2="256" y2="56" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="68" x2="256" y2="68" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="80" x2="256" y2="80" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="92" x2="256" y2="92" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="104" x2="256" y2="104" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="116" x2="256" y2="116" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="128" x2="256" y2="128" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="140" x2="256" y2="140" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="152" x2="256" y2="152" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="164" x2="256" y2="164" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="176" x2="256" y2="176" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="188" x2="256" y2="188" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="200" x2="256" y2="200" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="212" x2="256" y2="212" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="224" x2="256" y2="224" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="236" x2="256" y2="236" stroke="#38E8C8" stroke-width="1"/>
+    <line x1="0" y1="248" x2="256" y2="248" stroke="#38E8C8" stroke-width="1"/>
+  </g>
+
+  <!-- Outer tactical frame corners -->
+  <g stroke="#38E8C8" stroke-width="1.5" fill="none" opacity="0.5">
+    <polyline points="20,44 20,20 44,20"/>
+    <polyline points="212,20 236,20 236,44"/>
+    <polyline points="236,212 236,236 212,236"/>
+    <polyline points="44,236 20,236 20,212"/>
+  </g>
+
+  <!-- Drop-ship chevron (descending) -->
+  <polygon points="128,72 196,148 168,148 128,104 88,148 60,148" fill="#FF5A1F" opacity="0.9"/>
+  <polygon points="128,96 164,148 148,148 128,124 108,148 92,148" fill="#FF5A1F" opacity="0.65"/>
+
+  <!-- Predator eye reticle - outer angular frame -->
+  <polygon points="128,120 176,160 164,192 128,208 92,192 80,160" fill="none" stroke="#E6EDF3" stroke-width="1.2" opacity="0.4"/>
+  <polygon points="128,132 162,162 152,186 128,198 104,186 94,162" fill="none" stroke="#E6EDF3" stroke-width="1" opacity="0.25"/>
+
+  <!-- Eye - upper lid (angular predator shape) -->
+  <polygon points="96,156 128,140 160,156 128,164" fill="#0A0E14" stroke="#E6EDF3" stroke-width="1.5"/>
+
+  <!-- Eye - lower lid -->
+  <polygon points="96,156 128,190 160,156 128,180" fill="#0A0E14" stroke="#E6EDF3" stroke-width="1.5"/>
+
+  <!-- Iris / pupil - concentric tactical rings -->
+  <circle cx="128" cy="163" r="11" fill="none" stroke="#38E8C8" stroke-width="1.2"/>
+  <circle cx="128" cy="163" r="6" fill="#FF5A1F" opacity="0.85"/>
+  <circle cx="128" cy="163" r="2.5" fill="#0A0E14"/>
+
+  <!-- Reticle crossing lines -->
+  <g stroke="#38E8C8" stroke-width="1" opacity="0.7">
+    <line x1="128" y1="132" x2="128" y2="148"/>
+    <line x1="128" y1="178" x2="128" y2="196"/>
+    <line x1="98" y1="163" x2="116" y2="163"/>
+    <line x1="140" y1="163" x2="158" y2="163"/>
+  </g>
+
+  <!-- Reticle tick marks -->
+  <g stroke="#E6EDF3" stroke-width="1" opacity="0.6">
+    <line x1="128" y1="148" x2="128" y2="152"/>
+    <line x1="128" y1="174" x2="128" y2="178"/>
+    <line x1="112" y1="163" x2="116" y2="163"/>
+    <line x1="140" y1="163" x2="144" y2="163"/>
+  </g>
+
+  <!-- Descending trajectory lines from chevron to eye -->
+  <g stroke="#FF5A1F" stroke-width="1" opacity="0.35">
+    <line x1="128" y1="104" x2="128" y2="140"/>
+    <line x1="108" y1="110" x2="116" y2="148"/>
+    <line x1="148" y1="110" x2="140" y2="148"/>
+  </g>
+
+  <!-- Angular target brackets around eye -->
+  <g stroke="#38E8C8" stroke-width="1.5" fill="none">
+    <polyline points="80,152 74,152 74,170"/>
+    <polyline points="176,152 182,152 182,170"/>
+    <polyline points="80,174 74,174 74,160"/>
+    <polyline points="176,174 182,174 182,160"/>
+  </g>
+
+  <!-- Top tactical indicator bars -->
+  <g fill="#38E8C8" opacity="0.6">
+    <rect x="108" y="52" width="4" height="12"/>
+    <rect x="116" y="48" width="4" height="16"/>
+    <rect x="124" y="44" width="8" height="20"/>
+    <rect x="136" y="48" width="4" height="16"/>
+    <rect x="144" y="52" width="4" height="12"/>
+  </g>
+
+  <!-- Small HUD data dots -->
+  <g fill="#E6EDF3" opacity="0.4">
+    <circle cx="60" cy="128" r="1.5"/>
+    <circle cx="60" cy="136" r="1.5"/>
+    <circle cx="60" cy="144" r="1.5"/>
+    <circle cx="196" cy="128" r="1.5"/>
+    <circle cx="196" cy="136" r="1.5"/>
+    <circle cx="196" cy="144" r="1.5"/>
+  </g>
+
+  <!-- Bottom chevron tail accent -->
+  <polyline points="104,210 128,224 152,210" fill="none" stroke="#FF5A1F" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Tiny wordmark -->
+  <text x="128" y="244" text-anchor="middle" font-family="monospace" font-size="7" fill="#E6EDF3" opacity="0.35" letter-spacing="3">APEX-PREDICTION-OVERLAY</text>
+</svg>

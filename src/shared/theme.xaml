@@ -1,0 +1,10 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <SolidColorBrush x:Key="OverlayAccent" Color="#FF3B30" />
+  <SolidColorBrush x:Key="OverlayTeam" Color="#4CD964" />
+  <Style x:Key="OverlayLabel" TargetType="TextBlock">
+    <Setter Property="FontFamily" Value="Consolas" />
+    <Setter Property="FontSize" Value="12" />
+    <Setter Property="Foreground" Value="White" />
+  </Style>
+</ResourceDictionary>
